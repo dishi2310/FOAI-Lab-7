@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public API Playground</title>
+  <meta name="description" content="A premium playground for testing public APIs like Dog CEO, Joke Generator, Random User, and JSONPlaceholder.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1 class="gradient-text">Public API Playground</h1>
+      <p>Explore and interact with four different public APIs.</p>
+    </header>
+
+    <main class="grid-container">
+      
+      <!-- Dog Finder Card -->
+      <section class="card glass-effect" id="dog-card">
+        <div class="card-header">
+          <h2>🐶 Dog Finder</h2>
+        </div>
+        <div class="card-content" id="dog-content">
+          <div class="empty-state">Click the button to fetch a dog!</div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" id="btn-get-dog">Get Dog</button>
+          <button class="btn btn-secondary hidden" id="btn-copy-dog">Copy Image URL</button>
+        </div>
+        <div class="loader hidden" id="dog-loader"></div>
+        <div class="error-msg hidden" id="dog-error"></div>
+      </section>
+
+      <!-- Joke Generator Card -->
+      <section class="card glass-effect" id="joke-card">
+        <div class="card-header">
+          <h2>😂 Joke Generator</h2>
+        </div>
+        <div class="card-content" id="joke-content">
+          <div class="empty-state">Ready for a laugh?</div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" id="btn-get-joke">Get Joke</button>
+          <button class="btn btn-secondary hidden" id="btn-next-joke">Next Joke</button>
+        </div>
+        <div class="loader hidden" id="joke-loader"></div>
+        <div class="error-msg hidden" id="joke-error"></div>
+      </section>
+
+      <!-- Random User Profile Card -->
+      <section class="card glass-effect" id="user-card">
+        <div class="card-header">
+          <h2>👤 Random User Profile</h2>
+        </div>
+        <div class="card-content" id="user-content">
+          <div class="empty-state">Generate a random user identity.</div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" id="btn-get-user">Get User</button>
+        </div>
+        <div class="loader hidden" id="user-loader"></div>
+        <div class="error-msg hidden" id="user-error"></div>
+      </section>
+
+      <!-- JSONPlaceholder Card -->
+      <section class="card glass-effect" id="post-card">
+        <div class="card-header">
+          <h2>📝 JSONPlaceholder Post</h2>
+        </div>
+        <div class="card-content" id="post-content">
+          <div class="empty-state">Fetch a random mock post.</div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" id="btn-get-post">Get Post</button>
+        </div>
+        <div class="loader hidden" id="post-loader"></div>
+        <div class="error-msg hidden" id="post-error"></div>
+      </section>
+
+    </main>
+    
+    <div id="toast" class="toast hidden">Copied to clipboard!</div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
